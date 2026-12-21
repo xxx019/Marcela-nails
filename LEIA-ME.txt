@@ -1,0 +1,13 @@
+SITE MARCELA RAGAZZO - NAILS DESIGN
+
+Estrutura:
+  index.html      -> a página (textos e seções)
+  css/style.css   -> cores, fontes e animações
+  js/script.js    -> WhatsApp (no topo do arquivo), pétalas, carrossel
+  images/         -> fotos (foto-1.jpg ... foto-4.jpg) e logo.jpg
+
+Como usar: abra o index.html no navegador. Para colocar no ar, envie a pasta inteira
+para uma hospedagem (Netlify, Vercel, GitHub Pages, Hostinger etc.).
+
+Para trocar o WhatsApp: abra js/script.js e edite a linha WHATSAPP.
+Para trocar uma foto: substitua o arquivo em images/ mantendo o mesmo nome.
